@@ -1,38 +1,38 @@
-# Computational Physics: Numerical Methods and Simulations
+# Computational Physics
 
-I use this repository to collect coursework and computational projects from my Computational Physics studies at Addis Ababa University. Through these exercises, I explore how physical problems can be formulated as numerical algorithms, implemented mainly in Fortran, and analyzed through computational results and visualizations.
+This repository brings together problems and projects from my Computational Physics courses at Addis Ababa University. Most of the work is written in Fortran, with some Python scripts and plots.
 
 ## Topics and projects
 
-- **Numerical methods:** I implement root-finding methods such as bisection and Newton-Raphson, numerical integration using Simpson's rule, interpolation, and ordinary differential equation solvers including Euler, Runge-Kutta, and predictor-corrector methods.
-- **Classical mechanics:** I numerically investigate free fall with air resistance and linear and nonlinear pendulum motion. In the pendulum project, I compare Euler and fourth-order Runge-Kutta integration and examine the estimated period and energy behavior.
-- **Monte Carlo methods:** I use random sampling for numerical integration and for studying probability distributions.
-- **Statistical physics:** I implement a one-dimensional Ising model using Metropolis spin-flip sampling, examining magnetization, energy, and specific heat in relation to analytical results. I also use Metropolis sampling to reproduce a Boltzmann-type velocity distribution.
+- **Numerical methods:** root finding (bisection and Newton-Raphson), numerical integration, interpolation, and ODE solvers such as Euler and Runge-Kutta methods.
+- **Classical mechanics:** simulations of free fall with air resistance and linear and nonlinear pendulum motion, including comparisons of numerical methods.
+- **Monte Carlo methods:** random sampling for numerical integration and probability distributions.
+- **Statistical physics:** a one-dimensional Ising model using Metropolis spin-flip sampling, and a Metropolis simulation of the Boltzmann velocity distribution.
 
-The repository is organized by assignments, quizzes, and individual projects. Where available, I include PDF problem sheets or write-ups alongside the source code.
+The folders are arranged by assignments, quizzes, and individual projects. Some also contain the original problem sheets or short reports.
 
 ## Languages and tools
 
-- **Fortran 90/95** for most numerical methods and mechanics simulations.
-- **Python**, with NumPy and Matplotlib, for selected Monte Carlo and statistical-physics projects.
-- **Gnuplot** for plotting selected Fortran outputs.
+- Fortran 90/95
+- Python (NumPy and Matplotlib)
+- Gnuplot
 
 ## Running the programs
 
-These programs are independent exercises rather than one integrated package. To run a Fortran program, open its project folder and compile the relevant source file with a Fortran compiler. For example:
+The programs are separate exercises. For a Fortran file, compile it with a Fortran compiler, for example:
 
 ```bash
 gfortran program.f90 -o program
 ./program
 ```
 
-Run Python scripts with:
+Run a Python script with:
 
 ```bash
 python script.py
 ```
 
-Some programs write numerical output to files for subsequent plotting. I recommend checking the source file and any accompanying write-up for the required input parameters and output format.
+Some programs save output to files for plotting. Check the relevant source file for input parameters and output details.
 
 ## License
 
