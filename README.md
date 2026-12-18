@@ -1,59 +1,39 @@
-# Computational Physics Solved Problems
+# Computational Physics: Numerical Methods and Simulations
 
-Solutions to assignments, quizzes, and projects from Computational Physics courses at Addis Ababa University. Most code is written in Fortran, with Gnuplot used for plotting. The statistical/Monte Carlo projects (Ising Model, Metropolis-Boltzmann) are written in Python and belong to a **second, follow-up Computational Physics course** — the rest are from the first course.
+This repository collects coursework and computational projects developed during the Computational Physics courses at Addis Ababa University. The work focuses on translating physical problems into numerical algorithms, implementing them mainly in Fortran, and examining the results through plots and computational analysis.
 
-## Contents
+## Topics and projects
 
-### First Course (Fortran)
+- **Numerical methods:** root finding (bisection and Newton-Raphson), numerical integration (Simpson's rule), interpolation, and ordinary differential equations using Euler, Runge-Kutta, and predictor-corrector methods.
+- **Classical mechanics:** numerical simulations of free fall with air resistance and linear and nonlinear pendulum motion. The pendulum work compares Euler and fourth-order Runge-Kutta integration and examines the estimated period and energy behavior.
+- **Monte Carlo methods:** random sampling for numerical integration and simulations involving probability distributions.
+- **Statistical physics:** a one-dimensional Ising model using Metropolis spin-flip sampling, with magnetization, energy, and specific heat examined against analytical results; and a Metropolis sampler used to reproduce a Boltzmann-type velocity distribution.
 
-- **Assignment** – five problems: quadratic equation solver, exponential growth/decay, Simpson's rule integration, bisection root finding, and an ODE predictor-corrector solver. Includes the original question sheet and solution write-up as PDFs.
-- **Home_take** – take-home exam solutions: Monte Carlo estimation of an area (circle-in-square sampling) and an ODE driver using a predictor-corrector scheme.
-- **Quiz-2** – curve fitting and least-squares problems, plus additional numerical exercises.
-- **Quiz-3** – ODE problems solved with Euler's method via a custom ODE driver module.
-- **Miscellaneous codes** – standalone numerical methods practice: Euler and Runge-Kutta methods, Newton-Raphson, bisection, Simpson's rule, Monte Carlo integration, linear interpolation, Box-Muller sampling, radioactive decay, projectile motion, and simple harmonic motion.
+The repository is organized by assignments, quizzes, and individual projects. Many project folders also contain PDF problem sheets or write-ups alongside the source code.
 
-### Second Course (Fortran and Python)
+## Languages and tools
 
-- **Free Fall** – simulates a freely falling object using Euler's method, with and without air resistance.
-- **Pendulm Problem** – investigation of linear and non-linear simple pendulum; comparing Euler's method and RK4, including period estimation and energy conservation checks.
-- **Ising Model 1D** – 1D Ising model simulated with the Metropolis-Hastings algorithm; computes magnetization, energy, and specific heat and compares them with analytical results.
-- **Metropolis to Boltzman Distribution** – Metropolis Monte Carlo sampling used to recover a Boltzmann/Maxwell-type velocity distribution.
+- **Fortran 90/95** for most numerical methods and mechanics simulations.
+- **Python** with NumPy and Matplotlib for selected Monte Carlo and statistical-physics projects.
+- **Gnuplot** for plotting selected Fortran outputs.
 
-Most folders include a PDF write-up (questions and/or solutions) alongside the source code.
+## Running the programs
 
-## Requirements
-
-- A Fortran compiler (e.g. `gfortran`) for the Fortran folders
-- [Gnuplot](http://www.gnuplot.info/) for plotting Fortran output
-- Python 3 with NumPy and Matplotlib for the Ising Model and Metropolis folders
-
-## Usage
-
-Clone the repo and enter the folder you're interested in:
+The programs are independent exercises rather than one integrated package. Open the relevant project folder and compile a Fortran source file with a Fortran compiler, for example:
 
 ```bash
-git clone https://github.com/getabalew-phys/Computational-Physics-Solved-Problems.git
-cd Computational-Physics-Solved-Problems/"Ising Model 1D"
+gfortran program.f90 -o program
+./program
 ```
 
-For a Fortran problem:
+Run Python scripts with:
 
 ```bash
-gfortran ass_problem1.f90 -o problem1
-./problem1
+python script.py
 ```
 
-For a Python problem:
-
-```bash
-python Ising_model_1D.py
-```
-
-## Author
-
-Getabalew Manegerew
-Department of Physics, Addis Ababa University
+Some programs write numerical output to files for subsequent plotting. Check the source file and any accompanying write-up for the required input parameters and output format.
 
 ## License
 
-MIT License
+MIT
