@@ -12,7 +12,7 @@ Solutions to assignments, quizzes, and projects from Computational Physics cours
 - **Quiz-3** – ODE problems solved with Euler's method via a custom ODE driver module.
 - **Miscellaneous codes** – standalone numerical methods practice: Euler and Runge-Kutta methods, Newton-Raphson, bisection, Simpson's rule, Monte Carlo integration, linear interpolation, Box-Muller sampling, radioactive decay, projectile motion, and simple harmonic motion.
 
-### Second Course (Python)
+### Second Course (Fortran and Python)
 
 - **Free Fall** – simulates a freely falling object using Euler's method, with and without air resistance.
 - **Pendulm Problem** – investigation of linear and non-linear simple pendulum; comparing Euler's method and RK4, including period estimation and energy conservation checks.
@@ -23,7 +23,7 @@ Most folders include a PDF write-up (questions and/or solutions) alongside the s
 
 ## Requirements
 
-- A Fortran compiler (e.g. `gfortran`) for the first-course folders
+- A Fortran compiler (e.g. `gfortran`) for the Fortran folders
 - [Gnuplot](http://www.gnuplot.info/) for plotting Fortran output
 - Python 3 with NumPy and Matplotlib for the Ising Model and Metropolis folders
 
